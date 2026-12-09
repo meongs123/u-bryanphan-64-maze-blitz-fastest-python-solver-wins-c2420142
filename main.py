@@ -33,7 +33,7 @@ WALL = 35  # ord('#')
 
 # Bitboard parse table: '.'/'S'/'E' -> '1' (open), '#' -> '0' (wall),
 # '\n' (row separator) -> '0' (guard bit between rows).
-TABLE = bytes.maketrans(b".#SE\n", b"10010")
+TABLE = bytes.maketrans(b".#SE\n", b"10110")
 
 # Corridor-switch rule (see module docstring).
 SWITCH_MIN_DEPTH = 8    # start sampling the frontier from this layer
